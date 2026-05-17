@@ -68,7 +68,7 @@ export function BookingForm({ d }: { d: Dict }) {
         </div>
         <div>
           <label className={label}>{d.booking.guests}</label>
-          <input className={input} type="number" min={1} max={10} value={guests} onChange={(e) => setGuests(e.target.value)} />
+          <input className={input} type="number" min={1} max={12} value={guests} onChange={(e) => setGuests(e.target.value)} />
         </div>
       </div>
       <div>

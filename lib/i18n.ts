@@ -47,7 +47,7 @@ export const dictionaries: Record<Locale, Dict> = {
     nav: { home: "ראשי", gallery: "גלריה", attractions: "אטרקציות באזור", booking: "הזמנות" },
     hero: {
       title: "היופי של יפן, בלב הגליל",
-      subtitle: "וילת אירוח יוקרתית בעיצוב יפני אותנטי — בריכה מחוממת, סאונה, ג׳קוזי וגינה מטופחת. עד 10 אורחים.",
+      subtitle: "וילת אירוח יוקרתית בעיצוב יפני אותנטי — בריכה מחוממת, סאונה, ג׳קוזי וגינה מטופחת. עד 12 אורחים.",
       ctaBook: "לבדיקת זמינות",
       ctaGallery: "לגלריית התמונות",
     },
@@ -80,8 +80,8 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     rooms: {
       title: "חדרי הוילה",
-      subtitle: "5 חדרי שינה • עד 10 אורחים",
-      capacity: "תפוסה: עד 10 אורחים",
+      subtitle: "5 חדרי שינה • עד 12 אורחים",
+      capacity: "תפוסה: עד 12 אורחים",
       bedrooms: "5 חדרי שינה • 2 חדרי רחצה (כולל אמבטיה יפנית)",
     },
     gallery: { title: "גלריה", subtitle: "הצצה לוילה", viewAll: "לכל התמונות" },
@@ -131,7 +131,7 @@ export const dictionaries: Record<Locale, Dict> = {
     nav: { home: "Home", gallery: "Gallery", attractions: "Area", booking: "Book" },
     hero: {
       title: "The beauty of Japan, in the heart of the Galilee",
-      subtitle: "A luxury villa in authentic Japanese design — heated pool, sauna, jacuzzi and a tranquil garden. Up to 10 guests.",
+      subtitle: "A luxury villa in authentic Japanese design — heated pool, sauna, jacuzzi and a tranquil garden. Up to 12 guests.",
       ctaBook: "Check availability",
       ctaGallery: "View gallery",
     },
@@ -164,8 +164,8 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     rooms: {
       title: "Rooms",
-      subtitle: "5 bedrooms • up to 10 guests",
-      capacity: "Capacity: up to 10 guests",
+      subtitle: "5 bedrooms • up to 12 guests",
+      capacity: "Capacity: up to 12 guests",
       bedrooms: "5 bedrooms • 2 bathrooms (including a Japanese-style bath)",
     },
     gallery: { title: "Gallery", subtitle: "A glimpse inside", viewAll: "View all photos" },
@@ -215,7 +215,7 @@ export const dictionaries: Record<Locale, Dict> = {
     nav: { home: "ホーム", gallery: "ギャラリー", attractions: "周辺", booking: "予約" },
     hero: {
       title: "ガリラヤの中心で出会う、日本の美",
-      subtitle: "本格的な和風デザインの高級ヴィラ。温水プール、サウナ、ジャクジー、手入れの行き届いた庭園。最大10名様まで。",
+      subtitle: "本格的な和風デザインの高級ヴィラ。温水プール、サウナ、ジャクジー、手入れの行き届いた庭園。最大12名様まで。",
       ctaBook: "空室を確認",
       ctaGallery: "ギャラリーを見る",
     },
@@ -248,8 +248,8 @@ export const dictionaries: Record<Locale, Dict> = {
     },
     rooms: {
       title: "客室",
-      subtitle: "寝室5部屋 • 最大10名様",
-      capacity: "定員:最大10名様",
+      subtitle: "寝室5部屋 • 最大12名様",
+      capacity: "定員:最大12名様",
       bedrooms: "寝室5部屋 • 浴室2室(和風浴室含む)",
     },
     gallery: { title: "ギャラリー", subtitle: "ヴィラの内部", viewAll: "すべての写真を見る" },
