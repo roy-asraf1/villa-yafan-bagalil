@@ -38,7 +38,7 @@ export default async function LocaleLayout({
   const locale = rawLocale as Locale;
   const meta = localeMeta[locale];
   const sansFamily = locale === "he" ? "var(--font-sans-he)" : locale === "ja" ? "var(--font-sans-jp)" : "var(--font-sans-latin)";
-  const serifFamily = locale === "ja" ? "var(--font-serif-jp)" : "Georgia, 'Noto Serif Hebrew', serif";
+  const serifFamily = locale === "he" ? "var(--font-serif-he)" : locale === "ja" ? "var(--font-serif-jp)" : "var(--font-serif-latin)";
 
   return (
     <div

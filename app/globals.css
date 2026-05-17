@@ -34,7 +34,12 @@ body {
 }
 
 .font-serif {
-  font-family: var(--font-serif), "Times New Roman", "Noto Serif Hebrew", "Noto Serif JP", serif;
+  font-family: var(--font-serif), "Frank Ruhl Libre", "Playfair Display", "Noto Serif JP", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.015em;
 }
 
 /* Subtle washi paper texture overlay for hero */
